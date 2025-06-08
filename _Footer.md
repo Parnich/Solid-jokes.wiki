@@ -1,1 +1,1 @@
-cool mode
+cool mod with lore;)
