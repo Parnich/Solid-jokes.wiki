@@ -1,1 +1,1 @@
-cool mod with lore;)
+Mod is in development and any ideas and feedback are welcome
